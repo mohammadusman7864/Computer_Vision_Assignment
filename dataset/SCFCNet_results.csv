@@ -1,0 +1,2 @@
+Model,Accuracy_%,Processing_ms,FPS,Parameters,Model_MB
+SCFCNet,75.5,7.068778276,141.4671618,163074,0.622077942
